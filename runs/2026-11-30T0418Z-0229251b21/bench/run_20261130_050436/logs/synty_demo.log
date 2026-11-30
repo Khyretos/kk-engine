@@ -1,0 +1,52 @@
+[2026-11-30 05:08:58.977][engine][Application][Kreative Kompas Engine - Synty Demo][info]: Hardware target: desktop (no specific device recognised); platform backend: desktop
+[2026-11-30 05:08:58.977][engine][Application][Kreative Kompas Engine - Synty Demo][info]: UI profile: desktop
+[2026-11-30 05:08:58.977][engine][Governor][Kreative Kompas Engine - Synty Demo][info]: budget: 2 worker thread(s), frame cap 0, background cap 15, render scale 1.00
+[2026-11-30 05:08:58.982][engine][VulkanDevice][Kreative Kompas Engine - Synty Demo][info]: using device: llvmpipe (LLVM 23.1.2, 256 bits)
+[2026-11-30 05:08:58.982][engine][VulkanDevice][Kreative Kompas Engine - Synty Demo][info]: inline ray tracing (VK_KHR_ray_query): on
+[2026-11-30 05:08:59.061][engine][SwapChain][Kreative Kompas Engine - Synty Demo][info]: colour output: format 50 (8-bit sRGB)
+[2026-11-30 05:08:59.061][engine][Application][Kreative Kompas Engine - Synty Demo][info]: Hardware target: software-gpu (the only Vulkan device is a CPU: llvmpipe (LLVM 23.1.2, 256 bits))
+[2026-11-30 05:08:59.061][engine][Governor][Kreative Kompas Engine - Synty Demo][info]: budget: 2 worker thread(s), frame cap 0, background cap 15, render scale 0.75
+[2026-11-30 05:08:59.062][engine][Application][Kreative Kompas Engine - Synty Demo][info]: MSAA 1x (software rasteriser)
+[2026-11-30 05:08:59.168][engine][Application][Kreative Kompas Engine - Synty Demo][info]: mood 'morning' (assets/moods/morning.yaml)
+[2026-11-30 05:08:59.168][engine][Benchmark][Kreative Kompas Engine - Synty Demo][info]: benchmark: 3 s warm-up, then 20 s measured, uncapped (no vsync, no frame cap)
+[rmlui] Loaded font face 'Noto Sans' [regular] from 'assets/fonts/NotoSans-Regular.ttf'.
+[rmlui] Loaded font face 'Noto Sans' [bold] from 'assets/fonts/NotoSans-Bold.ttf'.
+[rmlui] Loaded font face 'Noto Sans' [italic] from 'assets/fonts/NotoSans-Italic.ttf'.
+[rmlui] Loaded font face 'Noto Color Emoji' [regular] from 'assets/fonts/NotoColorEmoji.ttf'.
+[ui] RmlUi initialised with real Vulkan rendering (text via glyph textures, <img>/background-image via stb_image, both real now -- see RmlVulkanRenderInterface.h)
+[2026-11-30 05:08:59.288][engine][Audio][Kreative Kompas Engine - Synty Demo][info]: Audio ready: 48000 Hz, 32 voices, output: Speakers (Realtek High Definition Audio) (WASAPI)
+[2026-11-30 05:08:59.443][engine][Physics][Kreative Kompas Engine - Synty Demo][info]: Task system: 2 worker(s) (4 usable cores)
+[2026-11-30 05:08:59.443][engine][Physics][Kreative Kompas Engine - Synty Demo][info]: FEMFX constraint solver memory: 67.2 MB
+[2026-11-30 05:08:59.488][engine][Physics][Kreative Kompas Engine - Synty Demo][info]: FEMFX scene created (ground + 0 object(s), cap=512)
+[2026-11-30 05:08:59.490][engine][ClothGpu][Kreative Kompas Engine - Synty Demo][info]: no compute queue of its own on this GPU: cloth pairs are searched on the CPU (KKE_CLOTH_GPU=shared to try the graphics queue)
+[2026-11-30 05:08:59.490][engine][RigidBodies][Kreative Kompas Engine - Synty Demo][info]: Jolt rigid-body world ready (65536 max bodies)
+[2026-11-30 05:08:59.494][engine][SyntyScene][Kreative Kompas Engine - Synty Demo][info]: Synty POLYGON Prototype pack not found. Put the extracted pack folder(s) in assets/synty/ (e.g. assets/synty/POLYGON_Prototype/Characters/...) or set KKE_ASSETS_DIR.
+[2026-11-30 05:08:59.495][engine][GameShell][Kreative Kompas Engine - Synty Demo][info]: no settings file at 'settings.json' (using defaults)
+[2026-11-30 05:08:59.495][engine][Governor][Kreative Kompas Engine - Synty Demo][info]: budget: 2 worker thread(s), frame cap 0, background cap 15, render scale 0.75
+[2026-11-30 05:08:59.504][engine][Governor][Kreative Kompas Engine - Synty Demo][info]: budget: 2 worker thread(s), frame cap 0, background cap 0, render scale 0.75
+[2026-11-30 05:08:59.504][engine][Input][Kreative Kompas Engine - Synty Demo][info]: touch controls: stick left, button synty.glass, button synty.ragdoll, button synty.crates, button synty.stand, button synty.next, button synty.prev, pause
+[2026-11-30 05:09:00.885][engine][Physics][Kreative Kompas Engine - Synty Demo][info]: perf: 1.4 fps, 1.4 ticks/s, step avg 0.07 ms max 0.07 ms, render prep 0.00 ms, 0 object(s) / 0 piece(s), 0 awake piece(s), 0 faces drawn
+[2026-11-30 05:09:01.898][engine][Physics][Kreative Kompas Engine - Synty Demo][info]: perf: 22.7 fps, 45.4 ticks/s, step avg 0.04 ms max 0.07 ms, render prep 0.00 ms, 0 object(s) / 0 piece(s), 0 awake piece(s), 0 faces drawn
+[2026-11-30 05:09:02.910][engine][Physics][Kreative Kompas Engine - Synty Demo][info]: perf: 24.7 fps, 49.4 ticks/s, step avg 0.03 ms max 0.06 ms, render prep 0.00 ms, 0 object(s) / 0 piece(s), 0 awake piece(s), 0 faces drawn
+[2026-11-30 05:09:03.938][engine][Physics][Kreative Kompas Engine - Synty Demo][info]: perf: 24.3 fps, 48.6 ticks/s, step avg 0.03 ms max 0.05 ms, render prep 0.00 ms, 0 object(s) / 0 piece(s), 0 awake piece(s), 0 faces drawn
+[2026-11-30 05:09:04.950][engine][Physics][Kreative Kompas Engine - Synty Demo][info]: perf: 24.7 fps, 49.4 ticks/s, step avg 0.03 ms max 0.05 ms, render prep 0.00 ms, 0 object(s) / 0 piece(s), 0 awake piece(s), 0 faces drawn
+[2026-11-30 05:09:05.958][engine][Physics][Kreative Kompas Engine - Synty Demo][info]: perf: 24.8 fps, 49.6 ticks/s, step avg 0.03 ms max 0.10 ms, render prep 0.00 ms, 0 object(s) / 0 piece(s), 0 awake piece(s), 0 faces drawn
+[2026-11-30 05:09:06.978][engine][Physics][Kreative Kompas Engine - Synty Demo][info]: perf: 24.5 fps, 49.0 ticks/s, step avg 0.03 ms max 0.05 ms, render prep 0.00 ms, 0 object(s) / 0 piece(s), 0 awake piece(s), 0 faces drawn
+[2026-11-30 05:09:07.989][engine][Physics][Kreative Kompas Engine - Synty Demo][info]: perf: 24.7 fps, 49.5 ticks/s, step avg 0.03 ms max 0.05 ms, render prep 0.00 ms, 0 object(s) / 0 piece(s), 0 awake piece(s), 0 faces drawn
+[2026-11-30 05:09:08.999][engine][Physics][Kreative Kompas Engine - Synty Demo][info]: perf: 24.8 fps, 49.5 ticks/s, step avg 0.03 ms max 0.05 ms, render prep 0.00 ms, 0 object(s) / 0 piece(s), 0 awake piece(s), 0 faces drawn
+[2026-11-30 05:09:10.011][engine][Physics][Kreative Kompas Engine - Synty Demo][info]: perf: 24.7 fps, 49.4 ticks/s, step avg 0.03 ms max 0.05 ms, render prep 0.00 ms, 0 object(s) / 0 piece(s), 0 awake piece(s), 0 faces drawn
+[2026-11-30 05:09:11.028][engine][Physics][Kreative Kompas Engine - Synty Demo][info]: perf: 24.6 fps, 49.2 ticks/s, step avg 0.03 ms max 0.05 ms, render prep 0.00 ms, 0 object(s) / 0 piece(s), 0 awake piece(s), 0 faces drawn
+[2026-11-30 05:09:12.038][engine][Physics][Kreative Kompas Engine - Synty Demo][info]: perf: 24.8 fps, 49.5 ticks/s, step avg 0.03 ms max 0.05 ms, render prep 0.00 ms, 0 object(s) / 0 piece(s), 0 awake piece(s), 0 faces drawn
+[2026-11-30 05:09:13.050][engine][Physics][Kreative Kompas Engine - Synty Demo][info]: perf: 24.7 fps, 49.4 ticks/s, step avg 0.03 ms max 0.06 ms, render prep 0.00 ms, 0 object(s) / 0 piece(s), 0 awake piece(s), 0 faces drawn
+[2026-11-30 05:09:14.059][engine][Physics][Kreative Kompas Engine - Synty Demo][info]: perf: 24.8 fps, 49.5 ticks/s, step avg 0.03 ms max 0.05 ms, render prep 0.00 ms, 0 object(s) / 0 piece(s), 0 awake piece(s), 0 faces drawn
+[2026-11-30 05:09:15.069][engine][Physics][Kreative Kompas Engine - Synty Demo][info]: perf: 24.8 fps, 49.5 ticks/s, step avg 0.03 ms max 0.04 ms, render prep 0.00 ms, 0 object(s) / 0 piece(s), 0 awake piece(s), 0 faces drawn
+[2026-11-30 05:09:16.079][engine][Physics][Kreative Kompas Engine - Synty Demo][info]: perf: 24.8 fps, 49.5 ticks/s, step avg 0.03 ms max 0.05 ms, render prep 0.00 ms, 0 object(s) / 0 piece(s), 0 awake piece(s), 0 faces drawn
+[2026-11-30 05:09:17.101][engine][Physics][Kreative Kompas Engine - Synty Demo][info]: perf: 24.5 fps, 48.9 ticks/s, step avg 0.03 ms max 0.05 ms, render prep 0.00 ms, 0 object(s) / 0 piece(s), 0 awake piece(s), 0 faces drawn
+[2026-11-30 05:09:18.112][engine][Physics][Kreative Kompas Engine - Synty Demo][info]: perf: 24.7 fps, 49.5 ticks/s, step avg 0.03 ms max 0.05 ms, render prep 0.00 ms, 0 object(s) / 0 piece(s), 0 awake piece(s), 0 faces drawn
+[2026-11-30 05:09:19.131][engine][Physics][Kreative Kompas Engine - Synty Demo][info]: perf: 24.5 fps, 49.1 ticks/s, step avg 0.03 ms max 0.06 ms, render prep 0.00 ms, 0 object(s) / 0 piece(s), 0 awake piece(s), 0 faces drawn
+[2026-11-30 05:09:20.140][engine][Physics][Kreative Kompas Engine - Synty Demo][info]: perf: 24.8 fps, 49.6 ticks/s, step avg 0.03 ms max 0.05 ms, render prep 0.00 ms, 0 object(s) / 0 piece(s), 0 awake piece(s), 0 faces drawn
+[2026-11-30 05:09:21.154][engine][Physics][Kreative Kompas Engine - Synty Demo][info]: perf: 24.7 fps, 49.3 ticks/s, step avg 0.03 ms max 0.05 ms, render prep 0.00 ms, 0 object(s) / 0 piece(s), 0 awake piece(s), 0 faces drawn
+[2026-11-30 05:09:22.162][engine][Physics][Kreative Kompas Engine - Synty Demo][info]: perf: 24.8 fps, 49.6 ticks/s, step avg 0.03 ms max 0.05 ms, render prep 0.00 ms, 0 object(s) / 0 piece(s), 0 awake piece(s), 0 faces drawn
+[2026-11-30 05:09:22.686][engine][Benchmark][Kreative Kompas Engine - Synty Demo][info]: benchmark: 6 screenshot(s) in C:/forgejo-runner/work/59de7f4dc19944e5/hostexecutor/results/bench/run_20261130_050436/reports/shots
+[2026-11-30 05:09:22.687][engine][Benchmark][Kreative Kompas Engine - Synty Demo][info]: benchmark: 478 frames, 24.7 fps avg, 20.0 fps 1% low, 0 hitch(es), verdict struggles; report C:\forgejo-runner\work\59de7f4dc19944e5\hostexecutor\results\bench\run_20261130_050436\reports\synty_demo.json
+[2026-11-30 05:09:22.688][engine][Physics][Kreative Kompas Engine - Synty Demo][info]: FEMFX scene destroyed
